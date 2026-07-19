@@ -1,0 +1,6 @@
+{
+  "name": "CRM Casino",
+  "description": "CRM centralizado estilo Kommo para agentes de casino con interfaz de chat tipo WhatsApp para clientes en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
